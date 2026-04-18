@@ -1,0 +1,32 @@
+<app-navbar></app-navbar>
+
+<div class="container mt-4">
+    <h2 class="mb-4">Tableau de bord</h2>
+
+    <div class="row">
+        <div class="col-md-4 mb-3">
+            <div class="card text-white bg-primary shadow">
+                <div class="card-body text-center">
+                    <h1 class="display-4">{{ totalUsers }}</h1>
+                    <h5>Utilisateurs</h5>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card text-white bg-success shadow">
+                <div class="card-body text-center">
+                    <h1 class="display-4">{{ totalRoles }}</h1>
+                    <h5>Roles</h5>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card text-white bg-warning shadow">
+                <div class="card-body text-center">
+                    <h1 class="display-4">{{ totalPermissions }}</h1>
+                    <h5>Permissions</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

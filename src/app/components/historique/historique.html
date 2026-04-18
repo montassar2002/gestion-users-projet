@@ -1,0 +1,32 @@
+<app-navbar></app-navbar>
+
+<div class="container mt-4">
+    <h2 class="mb-4">Historique des Actions</h2>
+
+    <div class="card shadow">
+        <div class="card-body">
+            <table class="table table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>Utilisateur</th>
+                        <th>Action</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let h of historiques">
+                        <td>{{ h.id }}</td>
+                        <td>{{ h.utilisateur?.nom }}</td>
+                        <td>
+                            <span class="badge bg-info">
+                                {{ h.action }}
+                            </span>
+                        </td>
+                        <td>{{ h.date | date:'dd/MM/yyyy HH:mm' }}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
